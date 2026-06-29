@@ -1,0 +1,23 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.db
+*.log
+
+# Visual Studio
+.vs/
+
+# Node / React
+node_modules/
+build/
+dist/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
